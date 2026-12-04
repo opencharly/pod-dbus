@@ -43,8 +43,7 @@ Author `dbus: list` / `call` / `introspect` / `notify` steps and run them with
 ## Layout
 
 - `charly.yml` — the `dbus:` candy entity.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
-- `CHANGELOG/` — per-CalVer history.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
